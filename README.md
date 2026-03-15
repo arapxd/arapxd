@@ -2,7 +2,7 @@
   <h1>Hi, I'm arapxd 👋</h1>
   <p><strong>Software Engineer | Systems & Game Development Specialist</strong></p>
 
-  <img src="https://komarev.com/ghpvc/?username=arapxd&label=PROFILE+VIEWS&color=2ea44f&style=flat-square" alt="Views" />
+
   
   <br/>
 
